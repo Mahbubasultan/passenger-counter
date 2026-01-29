@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>People Counter</title>
+    <link rel="stylesheet" href="js.css">
+</head>
+<body>
+  <div class="animated-background"></div>
+  <div class="container">
+    <div class="card">
+      <h1 class="title">People Entered</h1>
+      <h2 id="number" class="counter">0</h2>
+      
+      <div class="button-group">
+        <button class="btn btn-primary" onclick="mardom()">Add People</button>
+        <button class="btn btn-secondary" onclick="save()">Save</button>
+      </div>
+      <p id="my-p" class="previous">Previous entered:</p>
+    </div>
+  </div>
+  <script>
+     
+
+
+   
+
+
+
+
+     let countE=document.getElementById("number")
+     
+     let countl=document.getElementById("my-p")
+    let count=0;
+    
+     function mardom(){
+        count=count+1;
+        countE.textContent=count;
+     };
+
+     function save(){
+    
+        let countstr=count +" - "  ;
+        countl.textContent += countstr;
+         countE.textContent=0;
+         count=0;
+     };
+
+
+ 
+  </script>
+
+</body>
+</html>
